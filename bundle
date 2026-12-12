@@ -1,0 +1,4 @@
+id = agl.core
+name = AGL Core
+version = 0.1.0
+description = Session manager and plugin manager, also built into AGL
